@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "date": "12-09-2024",
+    "title": "The Mindful Living Show",
+    "description": "Explore mindfulness practices, meditation techniques and how to bring calm and clarity into your everyday life with expert guides.",
+    "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400&h=280&fit=crop",
+    "category": "Mindfulness"
+  },
+  {
+    "id": 2,
+    "date": "06-09-2024",
+    "title": "Nutrition Unlocked",
+    "description": "From superfoods to balanced diets, our nutrition experts break down the science of eating well for a healthier, happier you.",
+    "image": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400&h=280&fit=crop",
+    "category": "Nutrition"
+  },
+  {
+    "id": 3,
+    "date": "02-09-2024",
+    "title": "Move & Thrive",
+    "description": "Discover workout routines, fitness tips and how movement can transform your mental and physical wellbeing at any age.",
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=280&fit=crop",
+    "category": "Fitness"
+  },
+  {
+    "id": 4,
+    "date": "28-08-2024",
+    "title": "Sleep Science Podcast",
+    "description": "Uncover the secrets of quality sleep, tackle insomnia and learn evidence-based strategies for waking up refreshed every day.",
+    "image": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=400&h=280&fit=crop",
+    "category": "Sleep"
+  },
+  {
+    "id": 5,
+    "date": "20-08-2024",
+    "title": "Gut Health Diaries",
+    "description": "Join gastroenterology experts as they explore the gut-brain connection, probiotics and the foods that fuel a healthy microbiome.",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=280&fit=crop",
+    "category": "Gut Health"
+  },
+  {
+    "id": 6,
+    "date": "12-08-2024",
+    "title": "Mental Wellness Weekly",
+    "description": "A safe space to discuss anxiety, stress management, therapy insights and daily habits that protect and strengthen mental health.",
+    "image": "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=400&h=280&fit=crop",
+    "category": "Mental Health"
+  },
+  {
+    "id": 7,
+    "date": "05-08-2024",
+    "title": "Yoga & Breathwork",
+    "description": "From beginner flows to advanced pranayama, explore how yoga and conscious breathing can reduce stress and increase energy.",
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=280&fit=crop",
+    "category": "Yoga"
+  },
+  {
+    "id": 8,
+    "date": "29-07-2024",
+    "title": "Holistic Health Hub",
+    "description": "Bridging ancient healing wisdom with modern medicine — acupuncture, ayurveda, herbal remedies and integrative health practices.",
+    "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400&h=280&fit=crop",
+    "category": "Holistic"
+  },
+  {
+    "id": 9,
+    "date": "17-07-2024",
+    "title": "Women's Wellness Talks",
+    "description": "Conversations about hormonal health, reproductive wellness, postpartum care and thriving at every stage of a woman's life.",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=280&fit=crop",
+    "category": "Women's Health"
+  },
+  {
+    "id": 10,
+    "date": "10-07-2024",
+    "title": "Longevity Lab",
+    "description": "Scientists and biohackers discuss cutting-edge research on aging, cellular health and the lifestyle choices that extend healthy lifespan.",
+    "image": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=400&h=280&fit=crop",
+    "category": "Longevity"
+  },
+  {
+    "id": 11,
+    "date": "02-07-2024",
+    "title": "Stress-Free Living",
+    "description": "Practical tools for managing modern stress — from journaling and gratitude practices to digital detox and boundary-setting techniques.",
+    "image": "https://images.unsplash.com/photo-1528715471579-d1bcf0ba5e83?w=400&h=280&fit=crop",
+    "category": "Stress Relief"
+  },
+  {
+    "id": 12,
+    "date": "25-06-2024",
+    "title": "Kids & Family Wellness",
+    "description": "Building healthy habits for the whole family — children's nutrition, active play, screen time balance and raising emotionally resilient kids.",
+    "image": "https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=400&h=280&fit=crop",
+    "category": "Family"
+  }
+]
